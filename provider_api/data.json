@@ -1,9 +1,9 @@
 {
     "name": "Kiln",
-    "users": 87759,
-    "balanceUsd": 1815068191.3670914,
-    "balanceUsdDisplay": "$1,815,068,191.37",
-    "updatedAt": "2026-11-30 07:45:53",
+    "users": 71495,
+    "balanceUsd": 1593805034.3780267,
+    "balanceUsdDisplay": "$1,593,805,034.38",
+    "updatedAt": "2026-12-07 07:46:25",
     "supportedAssets": [
         {
             "name": "ADA",
@@ -14,96 +14,96 @@
                     "address": "7b75bdba3b996dc88fdc00099d794d1460cf6bf7a5997a0da1197f4e",
                     "fee": 5,
                     "users": 43,
-                    "balanceUsd": 11973952.748963466,
-                    "balanceToken": 83000750.884965
+                    "balanceUsd": 10728620.538861359,
+                    "balanceToken": 83205289.50716701
                 },
                 {
                     "nodeType": "posNode",
                     "address": "78da8fa2f5089964963a0ab7ad1402e8c656f203bef622cf9f5ee3c6",
                     "fee": 5,
                     "users": 100,
-                    "balanceUsd": 9810628.675194986,
-                    "balanceToken": 68005074.328128
+                    "balanceUsd": 8772270.153864268,
+                    "balanceToken": 68032910.209053
                 },
                 {
                     "nodeType": "posNode",
                     "address": "2d93bd7c54e3bd327c0af41c38ebdb03498df11e5b325aff5789a02d",
                     "fee": 5,
                     "users": 100,
-                    "balanceUsd": 5893544.79228961,
-                    "balanceToken": 40852728.701185
+                    "balanceUsd": 5255203.618526917,
+                    "balanceToken": 40756473.482755
                 },
                 {
                     "nodeType": "posNode",
                     "address": "e81076184cf505790a526960a7a79a1bcc2f3c9f3fed15e7b8713c02",
                     "fee": 3,
                     "users": 37,
-                    "balanceUsd": 10159621.430949027,
-                    "balanceToken": 70424213.720799
+                    "balanceUsd": 9175710.696293507,
+                    "balanceToken": 71161773.515399
                 },
                 {
                     "nodeType": "posNode",
                     "address": "4e0356a826bbf3e0525cd4612061a1304710b0c8d12df5457ac17cdf",
                     "fee": 5,
                     "users": 73,
-                    "balanceUsd": 1585531.969568285,
-                    "balanceToken": 10990551.473295
+                    "balanceUsd": 1417592.732832639,
+                    "balanceToken": 10994070.795155002
                 },
                 {
                     "nodeType": "posNode",
                     "address": "4744b317cba46d5f247e51d4df3d72c9e2a8b18231c30ba1708bd65b",
                     "fee": 10,
                     "users": 100,
-                    "balanceUsd": 16041934.806658128,
-                    "balanceToken": 111199088.76503092
+                    "balanceUsd": 14368177.30457938,
+                    "balanceToken": 111431693.19741017
                 },
                 {
                     "nodeType": "posNode",
                     "address": "pool1k3nkfa5ugavrpd9nwd3s6yyx454qxnquxwmux4rzfunl7q0z38t",
                     "fee": 5,
-                    "users": 10,
-                    "balanceUsd": 1053402.1492131497,
-                    "balanceToken": 7301947.084775
+                    "users": 12,
+                    "balanceUsd": 942059.6669478077,
+                    "balanceToken": 7306097.464953
                 },
                 {
                     "nodeType": "posNode",
                     "address": "daf97e5cf7b24fddbc0235684a1edff9c078c257d05df90d3fc6dc5f",
                     "fee": 3,
                     "users": 36,
-                    "balanceUsd": 11109446.32327713,
-                    "balanceToken": 77008186.526211
+                    "balanceUsd": 10021745.826161709,
+                    "balanceToken": 77723157.400581
                 },
                 {
                     "nodeType": "posNode",
                     "address": "dacdbb3e160587423dc699830ace34969d3280ed48cea25551633e1a",
                     "fee": 3,
                     "users": 43,
-                    "balanceUsd": 1887856.3134429425,
-                    "balanceToken": 13086195.917404998
+                    "balanceUsd": 1687711.9741297532,
+                    "balanceToken": 13088967.300458001
                 },
                 {
                     "nodeType": "posNode",
                     "address": "pool1qxpjz94fpwdwnltngf036yjkh63nrl55xkshug56aukqqwn6gsn",
                     "fee": 10,
                     "users": 100,
-                    "balanceUsd": 65839.12342998268,
-                    "balanceToken": 456382.014934
+                    "balanceUsd": 51675.126674744315,
+                    "balanceToken": 400763.9061999999
                 },
                 {
                     "nodeType": "posNode",
                     "address": "66958f34aa3334825ea628ee90d9c2f85ca204d62a8cc1759db22262",
                     "fee": 3,
                     "users": 49,
-                    "balanceUsd": 11105367.078771414,
-                    "balanceToken": 76979910.119571
+                    "balanceUsd": 9923217.444455538,
+                    "balanceToken": 76959025.37681901
                 },
                 {
                     "nodeType": "posNode",
                     "address": "pool1y6z9q5hgneup3j5s40jauhd6wq6qux7gkcfwnzfaynnsu0edy2g",
                     "fee": 3,
-                    "users": 5,
-                    "balanceUsd": 6159286.801403338,
-                    "balanceToken": 42694792.6178
+                    "users": 4,
+                    "balanceUsd": 5526726.17886124,
+                    "balanceToken": 42862253.359908
                 }
             ]
         },
@@ -115,169 +115,169 @@
                     "nodeType": "posNode",
                     "address": "3UDVJVLH6KIISVHVQYBTJTBKJOLZJYDXQBDT4RR3S54N67ZXY2XZSXEYPQ",
                     "fee": 10,
-                    "users": 53,
-                    "balanceUsd": 24517.749888087783,
-                    "balanceToken": 312400.65786599996
+                    "users": 52,
+                    "balanceUsd": 38036.96743533488,
+                    "balanceToken": 307249.6605150001
                 },
                 {
                     "nodeType": "posNode",
                     "address": "3UH7TH7JDHY7THADR3POAZJJFF4C7VPAPZV35NWN6WZ6GT775LYJDL4RYA",
                     "fee": 7,
                     "users": 4,
-                    "balanceUsd": 25055.899395012682,
-                    "balanceToken": 319257.659865
+                    "balanceUsd": 39563.85025072826,
+                    "balanceToken": 319583.299559
                 },
                 {
                     "nodeType": "posNode",
                     "address": "4LPK5JCE3WG3TWQCIKLAFFRU7ZPQZJNNQ6GQWCJHAP75TQLUV76XSKVBMI",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2373227.0889203097,
-                    "balanceToken": 30239222.898849
+                    "balanceUsd": 3746527.8515849398,
+                    "balanceToken": 30263175.22464
                 },
                 {
                     "nodeType": "posNode",
                     "address": "644QQ67PMAIWVZ4VKV6A5GNGWHF3YO5YCDRJA5ABS4ECQ75RZBEUGSDNTY",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 4431606.524691285,
-                    "balanceToken": 56466714.932493
+                    "balanceUsd": 7018005.745917369,
+                    "balanceToken": 56689058.78449
                 },
                 {
                     "nodeType": "posNode",
                     "address": "6SBJ63VWR5BT67WCEPTGCRQQ32MB4DQAGHRLYRORAGIAC54FK6F2IG2JSY",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2390831.059171283,
-                    "balanceToken": 30463529.448698
+                    "balanceUsd": 3774359.7153536286,
+                    "balanceToken": 30487991.535482
                 },
                 {
                     "nodeType": "posNode",
                     "address": "6U4PK2ALSZNH7PE2ULLSWLWXO2B5737Y3R3GN4ZZWQJXEWZZQKOLDQ7FWU",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2353564.4091364774,
-                    "balanceToken": 29988684.65093
+                    "balanceUsd": 3449976.630110865,
+                    "balanceToken": 27867735.517778
                 },
                 {
                     "nodeType": "posNode",
                     "address": "BPPF7ZR36NV5K53BKZQBOCKKXA4ARIYZEAWEHSE6KMYYBBCNY45SALZE44",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2390793.367257124,
-                    "balanceToken": 30463049.185263
+                    "balanceUsd": 3774387.4252626556,
+                    "balanceToken": 30488215.366684
                 },
                 {
                     "nodeType": "posNode",
                     "address": "CRTAUOE76O76I3WDS4FKYRWYSMBPMV4TRG4O5PZWIY7ZHIGQROREQY6F6Y",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 291646.42341966723,
-                    "balanceToken": 3716105.0649610003
+                    "balanceUsd": 454568.83472290286,
+                    "balanceToken": 3671852.136654999
                 },
                 {
                     "nodeType": "posNode",
                     "address": "E6HMDU5OLMWMEB6IODQCATNPUPFVALEV75JIPWE2NWL7JLSRYGY3DW6ZZU",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2373188.857625892,
-                    "balanceToken": 30238735.76273
+                    "balanceUsd": 3746492.817815692,
+                    "balanceToken": 30262892.233791
                 },
                 {
                     "nodeType": "posNode",
                     "address": "FCZ2CIH3KK73EDQBVXIJP76DSNNH7WY3FQABNYB45SLQFAMTXEKG3CQX4M",
                     "fee": 7,
                     "users": -1,
-                    "balanceUsd": 2428051.2523275027,
-                    "balanceToken": 30937782.301467
+                    "balanceUsd": 3833252.0714232097,
+                    "balanceToken": 30963703.918181
                 },
                 {
                     "nodeType": "posNode",
                     "address": "H5CAKBVGSVQYXFG5XNQZWTN3YFAGLFRRYEY3HTZXGCM3JZC67R4CMHX4UM",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 487519.1305667425,
-                    "balanceToken": 6211879.0593139995
+                    "balanceUsd": 769638.8108885677,
+                    "balanceToken": 6216880.033002
                 },
                 {
                     "nodeType": "posNode",
                     "address": "IMPMBHZWLU76247ZGQJAXHHKKIDTMFGZCWMT5TUMAHIWOHAC2JVQSTAP5I",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2369488.602659704,
-                    "balanceToken": 30191587.794788998
+                    "balanceUsd": 3740584.213269672,
+                    "balanceToken": 30215164.539832
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NYMNQ7BFWNKTNJE6U6EGTNSBQIAAERDRHD3VIEINQYFHGSMJXE7CIP6GI4",
                     "fee": 100,
                     "users": -1,
-                    "balanceUsd": 4943489.211537399,
-                    "balanceToken": 62989029.943082
+                    "balanceUsd": 7814150.678249905,
+                    "balanceToken": 63120046.233628
                 },
                 {
                     "nodeType": "posNode",
                     "address": "O43L3VSKD2A7JFWOA7U3FMICMK4M3R6UA5QVVAH6NFVO5Q7ZRULTCN4CEU",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 1001983.3506256182,
-                    "balanceToken": 12767087.491104
+                    "balanceUsd": 1712705.8933719746,
+                    "balanceToken": 13834654.542195
                 },
                 {
                     "nodeType": "posNode",
                     "address": "OIBN3WTHUAJWPIC5PL3MSVAGYCP5BUBYRE6NB6HKSYZLKELMDHN7YGEUPE",
                     "fee": 7,
                     "users": -1,
-                    "balanceUsd": 3274443.7406553016,
-                    "balanceToken": 41722359.653523
+                    "balanceUsd": 5168964.99117852,
+                    "balanceToken": 41753137.693048
                 },
                 {
                     "nodeType": "posNode",
                     "address": "QOV6MMF4P5KQICDP2TIYJBMOK45AN3X4JQRXI3NRRTH5NPGTIBKP6NIBDY",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2390892.1093700035,
-                    "balanceToken": 30464307.339097
+                    "balanceUsd": 3774475.140264631,
+                    "balanceToken": 30488923.898578
                 },
                 {
                     "nodeType": "posNode",
                     "address": "RH7RCUTV2XNNAAX42BQF7TWLNYPCGM4MDDQDW5I6XRPDIX7QIANMOZ3ACU",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2390921.517357525,
-                    "balanceToken": 30464682.050263
+                    "balanceUsd": 3774557.186442782,
+                    "balanceToken": 30489586.639645
                 },
                 {
                     "nodeType": "posNode",
                     "address": "RLQLT2SKHF24QUGUUMVZAM672FNWFNSM5I2XGZNCHJVHDVFU7GMCQAXVVE",
                     "fee": 7,
                     "users": 42,
-                    "balanceUsd": 34274.503889474494,
-                    "balanceToken": 436719.422132
+                    "balanceUsd": 54109.11810675536,
+                    "balanceToken": 437075.016491
                 },
                 {
                     "nodeType": "posNode",
                     "address": "U5P6Q4YYAEZPRUJZNKGOIICBO7CYZVD5EDRMGE35G2D35IULQYWGWN3GCU",
                     "fee": 10,
-                    "users": 197,
-                    "balanceUsd": 1317224.0955544976,
-                    "balanceToken": 16783827.059436
+                    "users": 199,
+                    "balanceUsd": 2077727.0826429564,
+                    "balanceToken": 16783171.315383
                 },
                 {
                     "nodeType": "posNode",
                     "address": "UDYUM7BGCA2FR3EXUGJDB2OCY64HS2SH5PQQJPCMLQZ6BOXCQLCSY2SITE",
                     "fee": 100,
                     "users": -1,
-                    "balanceUsd": 2149137.5084959646,
-                    "balanceToken": 27383914.697035
+                    "balanceUsd": 3390081.470499145,
+                    "balanceToken": 27383922.829806
                 },
                 {
                     "nodeType": "posNode",
                     "address": "ZM5EX56H6NV55PLEHMFUBRSYFXHJ5IPLQS2IFW2MKQH4CL5H34RGZUUOIE",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 2390708.1087589003,
-                    "balanceToken": 30461962.837166
+                    "balanceUsd": 3774107.0482659643,
+                    "balanceToken": 30485950.576853
                 }
             ]
         },
@@ -290,38 +290,8 @@
                     "address": "0x63b0a7343c481fe176603e4e30cc5acc521c75d4310ce1b7b657c8168df66c66",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 883413.7224678192,
-                    "balanceToken": 2340243.487075655
-                }
-            ]
-        },
-        {
-            "name": "ATOM",
-            "slug": "cosmos",
-            "nodes": [
-                {
-                    "nodeType": "posNode",
-                    "address": "cosmosvaloper15gyzcp2kas2yntv9k3p0zm4k8y6e89ecmkeqee",
-                    "fee": 8,
-                    "users": 787,
-                    "balanceUsd": 28891166.374348953,
-                    "balanceToken": 24883172.276799
-                },
-                {
-                    "nodeType": "posNode",
-                    "address": "cosmosvaloper1k6e7l0lz497l8njqjxpd3g4wlkdfwe93uqf03k",
-                    "fee": 10,
-                    "users": 15991,
-                    "balanceUsd": 2086215.881656649,
-                    "balanceToken": 1796800.7423870019
-                },
-                {
-                    "nodeType": "posNode",
-                    "address": "cosmosvaloper1uxlf7mvr8nep3gm7udf2u9remms2jyjqvwdul2",
-                    "fee": 8,
-                    "users": 1254,
-                    "balanceUsd": 27427.418337494128,
-                    "balanceToken": 23622.48608299991
+                    "balanceUsd": 853081.909620888,
+                    "balanceToken": 2341172.174391587
                 }
             ]
         },
@@ -334,7 +304,7 @@
                     "address": "NodeID-4ETxBbffoA8cU54eMDVwQM5Ue6FEYu4s5",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 1185740.9905702712,
+                    "balanceUsd": 1053567.2498581908,
                     "balanceToken": 185725.0
                 },
                 {
@@ -342,15 +312,15 @@
                     "address": "NodeID-4n7fR6oCvCh3Dxp9iFTiCYSDYWyLXAmr6",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 77294.70144622531,
-                    "balanceToken": 12106.824795857
+                    "balanceUsd": 87274.03710234596,
+                    "balanceToken": 15384.846618016
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-6sLurE42nazb1jqdtQrHRJjVQm9goufDY",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 6869604.554333621,
+                    "balanceUsd": 6103854.412962246,
                     "balanceToken": 1076000.0
                 },
                 {
@@ -358,7 +328,7 @@
                     "address": "NodeID-8MGoTPUouB48snkWNZFXzpD7nuyWLD7Xt",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 171442.61612722956,
+                    "balanceUsd": 152332.02446243187,
                     "balanceToken": 26853.402331074
                 },
                 {
@@ -366,7 +336,7 @@
                     "address": "NodeID-8vurcQrXtt3ovy1yWnKkxyHydFbCCJ9AQ",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 1121967.3049441678,
+                    "balanceUsd": 996902.3735380257,
                     "balanceToken": 175735.999149813
                 },
                 {
@@ -374,23 +344,31 @@
                     "address": "NodeID-A8X5CqiZhsqSEGNUNqZifHqskMvSUJBG",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 5096662.756894327,
-                    "balanceToken": 798300.554718068
+                    "balanceUsd": 4540049.181452178,
+                    "balanceToken": 800329.2
+                },
+                {
+                    "nodeType": "posNode",
+                    "address": "NodeID-AC2FHxLu2Zx2ULsKUkU7jgKKurfDH2HCm",
+                    "fee": 0,
+                    "users": 1,
+                    "balanceUsd": 103697.45229456306,
+                    "balanceToken": 18280.0
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-DFZqT6DxzBrwqc6SCwnDbeoWPQtZscuiL",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 5969405.444518527,
-                    "balanceToken": 935000.0
+                    "balanceUsd": 5396675.228312513,
+                    "balanceToken": 951337.0
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-DXvKQyCiZHz7DubHxd49RxNEQwpZejcSe",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 644823.475824996,
+                    "balanceUsd": 572945.4421089097,
                     "balanceToken": 101000.0
                 },
                 {
@@ -398,47 +376,39 @@
                     "address": "NodeID-F3rZS6LcSBDGF1Y28QFdRi7ZjESmS5aHD",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 153315.11508223828,
-                    "balanceToken": 24014.055324978
+                    "balanceUsd": 146579.33253372193,
+                    "balanceToken": 25839.305975475
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-GcNLmhPScWKS8ckmENJKepJVYWTifo2oB",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 474296.39622810844,
-                    "balanceToken": 74290.0
+                    "balanceUsd": 419475.0183258975,
+                    "balanceToken": 73945.91829716
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-Krsv3YUvmYVzDCuG3KkkJE54jLZVDAmkx",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 194966.88837909672,
+                    "balanceUsd": 173234.0621067535,
                     "balanceToken": 30538.05648297
-                },
-                {
-                    "nodeType": "posNode",
-                    "address": "NodeID-LHbiZ4wCi7J79R5ZU3fbnm7jsWvxiaCfc",
-                    "fee": 0,
-                    "users": 1,
-                    "balanceUsd": 95227.33984404276,
-                    "balanceToken": 14915.65007298
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-LhGbevD4PDDRaXRVLgrgryu94skjB8FfM",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 59613.14354395998,
-                    "balanceToken": 9337.326762548
+                    "balanceUsd": 52181.04995396138,
+                    "balanceToken": 9198.582723603
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-MFdkJJJmh2XTSMep7PTfVjWuxa6tNiRX8",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 211042.98736792104,
+                    "balanceUsd": 187518.16928934984,
                     "balanceToken": 33056.088252508
                 },
                 {
@@ -446,15 +416,15 @@
                     "address": "NodeID-PM5DMvZ18aKJMFDBb16XQFt2cKegpBb91",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 28277.93218404048,
-                    "balanceToken": 4429.229483207
+                    "balanceUsd": 28737.160522761973,
+                    "balanceToken": 5065.845714935
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-QFqW2naS7irCybqFjdHrpF1z4SqHriSWb",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 43907.41190087276,
+                    "balanceUsd": 39013.08259786589,
                     "balanceToken": 6877.306376469
                 }
             ]
@@ -468,7 +438,7 @@
                     "address": "bbnvaloper1uxlf7mvr8nep3gm7udf2u9remms2jyjqrxz9qp",
                     "fee": 8,
                     "users": -1,
-                    "balanceUsd": 876599.2083103582,
+                    "balanceUsd": 520828.6263076277,
                     "balanceToken": 94604711.960441
                 }
             ]
@@ -482,16 +452,16 @@
                     "address": "crocncl1lqm9hhzuqgutgswlff5yf9kmn7vx6pmksk4kvs",
                     "fee": 5,
                     "users": 233,
-                    "balanceUsd": 28324.29379081495,
-                    "balanceToken": 719463.5554230004
+                    "balanceUsd": 24451.157644314073,
+                    "balanceToken": 719463.5554230002
                 },
                 {
                     "nodeType": "posNode",
                     "address": "crocncl1x0latp7jgk2hf27wakpnafnc4puvdwgq3nwd3r",
                     "fee": 15,
-                    "users": 136,
-                    "balanceUsd": 7223046.67901521,
-                    "balanceToken": 183472141.725764
+                    "users": 137,
+                    "balanceUsd": 6235034.953576824,
+                    "balanceToken": 183462905.157385
                 }
             ]
         },
@@ -503,9 +473,9 @@
                     "nodeType": "posNode",
                     "address": "dydxvaloper1u9xeaqdjz3kky2ymdhdsn0ra5uy9tc3elj2jte",
                     "fee": 5,
-                    "users": 539,
-                    "balanceUsd": 1456004.4989182027,
-                    "balanceToken": 21115231.658956993
+                    "users": -1,
+                    "balanceUsd": 1137963.4218619692,
+                    "balanceToken": 21318696.938573003
                 }
             ]
         },
@@ -518,7 +488,7 @@
                     "address": "Operator for Swell Network",
                     "fee": 100,
                     "users": -1,
-                    "balanceUsd": 582503.3252770728,
+                    "balanceUsd": 503811.49232028605,
                     "balanceToken": 352.0,
                     "liquidStakingProvider": "swell-network"
                 },
@@ -527,8 +497,8 @@
                     "address": "VaaS",
                     "fee": 0,
                     "users": -1,
-                    "balanceUsd": 686228633.3122045,
-                    "balanceToken": 414680.0
+                    "balanceUsd": 598057160.8850986,
+                    "balanceToken": 417847.0
                 }
             ]
         },
@@ -541,16 +511,16 @@
                     "address": "fetchvaloper146mj09yzu3mvz7pmy4dvs4z9wr2mst7ryjvncp",
                     "fee": 10,
                     "users": 343,
-                    "balanceUsd": 50145.759377659284,
-                    "balanceToken": 403202.07217300026
+                    "balanceUsd": 38813.62167465846,
+                    "balanceToken": 403202.072173
                 },
                 {
                     "nodeType": "posNode",
                     "address": "fetchvaloper1uxlf7mvr8nep3gm7udf2u9remms2jyjqlr0wzf",
                     "fee": 10,
-                    "users": 387,
-                    "balanceUsd": 20175240.142770812,
-                    "balanceToken": 162221067.805331
+                    "users": 388,
+                    "balanceUsd": 10226696.21275467,
+                    "balanceToken": 106236546.0
                 }
             ]
         },
@@ -563,32 +533,32 @@
                     "address": "NodeID-78MUvGDAGt5bJWKgxBbayhoq9cuYgw8rz",
                     "fee": 15,
                     "users": -1,
-                    "balanceUsd": 1009486.1936890737,
-                    "balanceToken": 200302964.2786431
+                    "balanceUsd": 864653.6010989159,
+                    "balanceToken": 195242745.93731982
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-7ady1Dgt1oZwpjQk9BpZaNA5d8LLjDbLi",
                     "fee": 15,
                     "users": -1,
-                    "balanceUsd": 1466644.4611848313,
-                    "balanceToken": 291738371.5962864
+                    "balanceUsd": 857266.7362261495,
+                    "balanceToken": 193574757.99417835
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-ZPP3u3NyjAbTeGUzgjgTLwiuwuojzAeG",
                     "fee": 20,
                     "users": -1,
-                    "balanceUsd": 1012999.0998863429,
-                    "balanceToken": 200999997.61
+                    "balanceUsd": 889762.1440009262,
+                    "balanceToken": 200912370.0
                 },
                 {
                     "nodeType": "posNode",
                     "address": "NodeID-t3mLmFZJLYdPc4pBxunh585ahrHTAezm",
                     "fee": 15,
                     "users": -1,
-                    "balanceUsd": 600120.7912525444,
-                    "balanceToken": 118270653.83330664
+                    "balanceUsd": 547362.6502438019,
+                    "balanceToken": 123596995.05247645
                 }
             ]
         },
@@ -601,24 +571,38 @@
                     "address": "EQBDeq6wDuTBDkKUlXSfUBdbxz1z4v1nNX8vBOEgz2IA-IQS",
                     "fee": 15,
                     "users": 16,
-                    "balanceUsd": 9978424.506680613,
-                    "balanceToken": 10176847.865429172
+                    "balanceUsd": 8161577.665960324,
+                    "balanceToken": 10267811.281710718
                 },
                 {
                     "nodeType": "posNode",
                     "address": "EQCGXN12Cezmurk-BdzagP7bR1bp7GT-JrGDm8juleoVGzbI",
                     "fee": 15,
                     "users": 18,
-                    "balanceUsd": 864147.0959580764,
-                    "balanceToken": 881330.8677166359
+                    "balanceUsd": 702078.1116037472,
+                    "balanceToken": 883261.2823171479
                 },
                 {
                     "nodeType": "hostingNode",
                     "address": "single_nominator_pool_v1",
                     "fee": 0,
                     "users": 1,
-                    "balanceUsd": 51347506.94278756,
-                    "balanceToken": 52440240.59627926
+                    "balanceUsd": 48237468.105872646,
+                    "balanceToken": 60685965.32314711
+                }
+            ]
+        },
+        {
+            "name": "HYPE",
+            "slug": "hyperliquid",
+            "nodes": [
+                {
+                    "nodeType": "posNode",
+                    "address": "0x4e256d24da830290d10f425b44f3e9439394385a",
+                    "fee": 0,
+                    "users": -1,
+                    "balanceUsd": 489038.34110857255,
+                    "balanceToken": 7831.44396366
                 }
             ]
         },
@@ -630,41 +614,41 @@
                     "nodeType": "posNode",
                     "address": "injvaloper1dyntafvjynns5zyltwgyktej0y5zt84y3npkt4",
                     "fee": 10,
-                    "users": 2724,
-                    "balanceUsd": 1495248.4868806289,
-                    "balanceToken": 245123.0845120003
+                    "users": -1,
+                    "balanceUsd": 1360251.373211812,
+                    "balanceToken": 255742.9294089996
                 },
                 {
                     "nodeType": "posNode",
                     "address": "injvaloper1hjsckuww8tglaf5zk590la4k0v853j5qswcvw4",
                     "fee": 7,
-                    "users": 1,
-                    "balanceUsd": 6.099990500109061,
+                    "users": -1,
+                    "balanceUsd": 5.318822992898522,
                     "balanceToken": 1.0
                 },
                 {
                     "nodeType": "posNode",
                     "address": "injvaloper1rf0fczrw2gnhuju86kmjtku4dvf9dcc2mpe7pe",
                     "fee": 10,
-                    "users": 325,
-                    "balanceUsd": 37854.60137479756,
+                    "users": -1,
+                    "balanceUsd": 33006.92421991177,
                     "balanceToken": 6205.682021000005
                 },
                 {
                     "nodeType": "posNode",
                     "address": "injvaloper1u8npsgrcyk4csp0cpzecwkvcqw4e6thqzcrvp7",
                     "fee": 7,
-                    "users": 93,
-                    "balanceUsd": 2283.779762129105,
-                    "balanceToken": 374.390708
+                    "users": -1,
+                    "balanceUsd": 1933.0569763312458,
+                    "balanceToken": 363.43698199999994
                 },
                 {
                     "nodeType": "posNode",
                     "address": "injvaloper1vm2gflv53mzy9ak4f8cr9ml3xus980wywe9fx2",
                     "fee": 10,
-                    "users": 42,
-                    "balanceUsd": 10455735.96773855,
-                    "balanceToken": 1714057.746082
+                    "users": -1,
+                    "balanceUsd": 9333310.539437762,
+                    "balanceToken": 1754769.9090379998
                 }
             ]
         },
@@ -677,8 +661,8 @@
                     "address": "0x9fd70830febdaff0a1ccd99923085de52621e97173e31649f2c1c7a1699205fd",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 8699749.379123732,
-                    "balanceToken": 277878792.0158816
+                    "balanceUsd": 8002374.681560887,
+                    "balanceToken": 275219372.02730095
                 }
             ]
         },
@@ -689,25 +673,25 @@
                 {
                     "nodeType": "posNode",
                     "address": "0x21Ffdc9DeeB3c11406190307c23C894EE75394A9",
-                    "fee": 0,
+                    "fee": 15,
                     "users": -1,
-                    "balanceUsd": 1310205.9096441169,
-                    "balanceToken": 141895807.69179
+                    "balanceUsd": 1055461.52312722,
+                    "balanceToken": 142003220.25894526
                 },
                 {
                     "nodeType": "posNode",
                     "address": "0x59181884895bbBE4ea8fe877c9b9ceFc3cAD6F41",
                     "fee": 15,
                     "users": -1,
-                    "balanceUsd": 1308433.2973878174,
-                    "balanceToken": 141703833.0975827
+                    "balanceUsd": 1053010.3382563933,
+                    "balanceToken": 141673434.53253043
                 },
                 {
                     "nodeType": "posNode",
                     "address": "0x78B9eF359d0F3Ca7E30A2d03D4A00C7EE65af696",
                     "fee": 15,
                     "users": -1,
-                    "balanceUsd": 1293624.6514086605,
+                    "balanceUsd": 1041315.9148716305,
                     "balanceToken": 140100051.0
                 }
             ]
@@ -718,35 +702,27 @@
             "nodes": [
                 {
                     "nodeType": "posNode",
-                    "address": "cosmose.poolv1.near",
-                    "fee": 100,
-                    "users": 220,
-                    "balanceUsd": 4139.234945320027,
-                    "balanceToken": 1033.4384666105
-                },
-                {
-                    "nodeType": "posNode",
                     "address": "kiln-1.poolv1.near",
                     "fee": 5,
                     "users": 537,
-                    "balanceUsd": 36576010.898073375,
-                    "balanceToken": 12355122.433488538
+                    "balanceUsd": 36088836.39446384,
+                    "balanceToken": 12520419.493239485
                 },
                 {
                     "nodeType": "posNode",
                     "address": "kiln.poolv1.near",
                     "fee": 100,
                     "users": 141,
-                    "balanceUsd": 4464355.505250032,
-                    "balanceToken": 1508028.2813697474
+                    "balanceUsd": 4319521.506190966,
+                    "balanceToken": 1509444.996200694
                 },
                 {
                     "nodeType": "posNode",
                     "address": "trust-nodes.poolv1.near",
                     "fee": 10,
                     "users": 11817,
-                    "balanceUsd": 4689891.612324849,
-                    "balanceToken": 1584212.8118218773
+                    "balanceUsd": 4547445.27409097,
+                    "balanceToken": 1577660.2446207565
                 }
             ]
         },
@@ -758,17 +734,17 @@
                     "nodeType": "posNode",
                     "address": "osmovaloper146mj09yzu3mvz7pmy4dvs4z9wr2mst7rq8p8gy",
                     "fee": 8,
-                    "users": 823,
-                    "balanceUsd": 446530.54160476156,
-                    "balanceToken": 16004655.21893002
+                    "users": -1,
+                    "balanceUsd": 416928.7673498779,
+                    "balanceToken": 17161151.26016601
                 },
                 {
                     "nodeType": "posNode",
                     "address": "osmovaloper1f7jtv9sd3g9jay64zrydfqh7l3eqdzgs289m8u",
                     "fee": 10,
-                    "users": 1430,
-                    "balanceUsd": 12716.538672308998,
-                    "balanceToken": 455789.2418669993
+                    "users": -1,
+                    "balanceUsd": 11054.498055675918,
+                    "balanceToken": 455012.7697939994
                 }
             ]
         },
@@ -780,9 +756,9 @@
                     "nodeType": "posNode",
                     "address": "0xf3ad5b5d88d864559ad12e4d9b19c4f8b346c465",
                     "fee": 5,
-                    "users": 488,
-                    "balanceUsd": 12020981.708627352,
-                    "balanceToken": 159105810.31403458
+                    "users": 490,
+                    "balanceUsd": 9950375.691164322,
+                    "balanceToken": 160210848.78766078
                 }
             ]
         },
@@ -795,7 +771,7 @@
                     "address": "seivaloper1u9xeaqdjz3kky2ymdhdsn0ra5uy9tc3eqkjc8w",
                     "fee": 5,
                     "users": -1,
-                    "balanceUsd": 79.46805510576561,
+                    "balanceUsd": 65.40790585410967,
                     "balanceToken": 2104.9408169999997
                 },
                 {
@@ -803,8 +779,8 @@
                     "address": "seivaloper1uxlf7mvr8nep3gm7udf2u9remms2jyjq6ee35g",
                     "fee": 5,
                     "users": -1,
-                    "balanceUsd": 3672093.866278716,
-                    "balanceToken": 97266005.22308001
+                    "balanceUsd": 3022279.220316063,
+                    "balanceToken": 97262231.65444
                 }
             ]
         },
@@ -816,49 +792,49 @@
                     "nodeType": "posNode",
                     "address": "8VXS59E5BGN2w9zpKy6b7qMvdet6X6xF8AWwMNQNFkE2",
                     "fee": 5,
-                    "users": 118,
-                    "balanceUsd": 25819506.388377555,
-                    "balanceToken": 362002.92140360596
+                    "users": 130,
+                    "balanceUsd": 22410336.18215432,
+                    "balanceToken": 366487.990384152
                 },
                 {
                     "nodeType": "posNode",
                     "address": "wl_node_solana_Kiln-validator_1",
                     "fee": 0,
-                    "users": 927,
-                    "balanceUsd": 6339160.793189911,
-                    "balanceToken": 88878.33453760095
+                    "users": 922,
+                    "balanceUsd": 5420540.86382903,
+                    "balanceToken": 88644.94989422798
                 },
                 {
                     "nodeType": "posNode",
                     "address": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
                     "fee": 5,
-                    "users": 2621,
-                    "balanceUsd": 447185285.354027,
-                    "balanceToken": 6269770.50884803
+                    "users": 2616,
+                    "balanceUsd": 389461994.1756741,
+                    "balanceToken": 6369076.412611232
                 },
                 {
                     "nodeType": "posNode",
                     "address": "wl_node_solana_Kiln-validator_3",
                     "fee": 10,
-                    "users": 42913,
-                    "balanceUsd": 44472330.82677271,
-                    "balanceToken": 623525.230837343
+                    "users": 42787,
+                    "balanceUsd": 37027242.03801077,
+                    "balanceToken": 605525.9240057357
                 },
                 {
                     "nodeType": "posNode",
                     "address": "HCvnhbT3Sn5RsueDisWzzn5FkW8tAqoQK1dr7cvAVzin",
                     "fee": 7,
-                    "users": -1,
-                    "balanceUsd": 84838614.09484144,
-                    "balanceToken": 1189481.53726093
+                    "users": 8886,
+                    "balanceUsd": 80600439.59797908,
+                    "balanceToken": 1318101.2945207409
                 },
                 {
                     "nodeType": "posNode",
                     "address": "wl_node_solana_Kiln-validator_2",
                     "fee": 8,
-                    "users": -1,
-                    "balanceUsd": 13977627.525710199,
-                    "balanceToken": 195973.614773528
+                    "users": 49,
+                    "balanceUsd": 11994907.944498718,
+                    "balanceToken": 196159.02553585198
                 }
             ]
         },
@@ -870,9 +846,9 @@
                     "nodeType": "posNode",
                     "address": "0x92c7bf9914897e8878e559c19a6cffd22e6a569a6dd4d26f8e82e0f2ad1873d6",
                     "fee": 10,
-                    "users": 785,
-                    "balanceUsd": 36041976.13454834,
-                    "balanceToken": 54951497.76611379
+                    "users": 783,
+                    "balanceUsd": 33833928.07094513,
+                    "balanceToken": 57642857.87668819
                 }
             ]
         },
@@ -884,17 +860,17 @@
                     "nodeType": "posNode",
                     "address": "celestiavaloper1djqecw6nn5tydxq0shan7srv8j65clsfmnxcfu",
                     "fee": 10,
-                    "users": 576,
-                    "balanceUsd": 2411.0352997502137,
-                    "balanceToken": 7267.738020999984
+                    "users": -1,
+                    "balanceUsd": 1865.0293817410886,
+                    "balanceToken": 7267.738020999989
                 },
                 {
                     "nodeType": "posNode",
                     "address": "celestiavaloper1uxlf7mvr8nep3gm7udf2u9remms2jyjqa02qlj",
                     "fee": 20,
-                    "users": 265,
-                    "balanceUsd": 3066496.8400572496,
-                    "balanceToken": 9243537.694396
+                    "users": -1,
+                    "balanceUsd": 2462255.6325345915,
+                    "balanceToken": 9595038.583943002
                 }
             ]
         },
@@ -907,16 +883,16 @@
                     "address": "TFqEaQBVpJmc6y6sbvXgzu9zsXL1pTKw47",
                     "fee": 10,
                     "users": -1,
-                    "balanceUsd": 34341516.36953537,
-                    "balanceToken": 115170771.0
+                    "balanceUsd": 30082499.797088105,
+                    "balanceToken": 113970056.0
                 },
                 {
                     "nodeType": "posNode",
                     "address": "TQzd66b9EFVHJfZK5AmiVhBjtJvXGeSPPZ",
                     "fee": 2,
                     "users": -1,
-                    "balanceUsd": 43694721.61733106,
-                    "balanceToken": 146538514.0
+                    "balanceUsd": 36925272.4188251,
+                    "balanceToken": 139894470.0
                 }
             ]
         },
@@ -929,7 +905,7 @@
                     "address": "xdc_nodes",
                     "fee": 0,
                     "users": -1,
-                    "balanceUsd": 9792333.286343131,
+                    "balanceUsd": 9616991.849564241,
                     "balanceToken": 390000000.0
                 }
             ]
@@ -943,47 +919,47 @@
                     "address": "tezos_trd_kiln_Binance",
                     "fee": 3,
                     "users": -1,
-                    "balanceUsd": 326891.1288790552,
-                    "balanceToken": 1471087.281862
+                    "balanceUsd": 286509.0223991941,
+                    "balanceToken": 1471632.443832
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tezos_trd_kiln_Bitpanda",
                     "fee": 3,
                     "users": -1,
-                    "balanceUsd": 394962.36735187913,
-                    "balanceToken": 1777423.93138
+                    "balanceUsd": 346184.0172406429,
+                    "balanceToken": 1778148.649705
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tezos_trd_kiln_CDC_Staking_CA",
                     "fee": 3,
                     "users": -1,
-                    "balanceUsd": 6660.640268891148,
-                    "balanceToken": 29974.454254
+                    "balanceUsd": 5840.755412037085,
+                    "balanceToken": 30000.609017
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tezos_trd_kiln_CDC_ex_ROW",
                     "fee": 3,
                     "users": -1,
-                    "balanceUsd": 54538.178010171214,
-                    "balanceToken": 245434.681332
+                    "balanceUsd": 47935.445874417426,
+                    "balanceToken": 246216.879202
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tezos_trd_kiln_Crypto_com",
                     "fee": 3,
                     "users": -1,
-                    "balanceUsd": 291375.61503238516,
-                    "balanceToken": 1311259.08185
+                    "balanceUsd": 256047.1837590493,
+                    "balanceToken": 1315167.4583100001
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tezos_trd_kiln_Komainu",
                     "fee": 4,
                     "users": -1,
-                    "balanceUsd": 1.2305474181132368,
+                    "balanceUsd": 1.0781336681432616,
                     "balanceToken": 5.537754
                 },
                 {
@@ -991,40 +967,40 @@
                     "address": "tezos_trd_kiln_Revolut",
                     "fee": 1,
                     "users": -1,
-                    "balanceUsd": 2283974.041255253,
-                    "balanceToken": 10278422.591996
+                    "balanceUsd": 2007131.2601233446,
+                    "balanceToken": 10309481.553818
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tezos_trd_ledger_Komainu",
                     "fee": 4,
                     "users": -1,
-                    "balanceUsd": 17.511510512231986,
-                    "balanceToken": 78.80593300000001
+                    "balanceUsd": 15.346720699865323,
+                    "balanceToken": 78.827298
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tz3LV9aGKHDnAZHCtC9SjNtTrKRu678FqSki",
                     "fee": 12,
                     "users": 99,
-                    "balanceUsd": 2643088.901938415,
-                    "balanceToken": 11894524.27725803
+                    "balanceUsd": 2316452.002597363,
+                    "balanceToken": 11898284.713882996
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tz3Vq38qYD3GEbWcXHMLt5PaASZrkDtEiA8D",
                     "fee": 10,
                     "users": 29,
-                    "balanceUsd": 57708.8556994546,
-                    "balanceToken": 259703.47975299996
+                    "balanceUsd": 50593.160891267005,
+                    "balanceToken": 259868.036197
                 },
                 {
                     "nodeType": "posNode",
                     "address": "tz3dKooaL9Av4UY15AUx9uRGL5H6YyqoGSPV",
                     "fee": 15,
                     "users": 116,
-                    "balanceUsd": 7082435.591852039,
-                    "balanceToken": 31872632.822761998
+                    "balanceUsd": 6214805.354724274,
+                    "balanceToken": 31921888.935735
                 }
             ]
         }
